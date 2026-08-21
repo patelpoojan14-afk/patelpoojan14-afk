@@ -1,0 +1,12 @@
+const palette={text:'#cfe4df',grid:'rgba(151,190,182,.12)',a:'#72e6bf',b:'#7eb9ff',c:'#f1c674'};
+Chart.defaults.color=palette.text;Chart.defaults.borderColor=palette.grid;Chart.defaults.font.family='Inter, system-ui, sans-serif';
+const datasets={
+  'All':{labels:['Signal Noise','High Time','Low Resolution','Pressure Drift','Missing Feature'],values:[34,26,18,13,9]},
+  'Platform A':{labels:['High Time','Signal Noise','Pressure Drift','Low Resolution','Other'],values:[39,28,15,11,7]},
+  'Platform B':{labels:['Signal Noise','Low Resolution','Missing Feature','Pressure Drift','Other'],values:[42,22,16,12,8]}
+};
+const pareto=new Chart(document.getElementById('paretoChart'),{type:'bar',data:{labels:datasets.All.labels,datasets:[{label:'Failure share %',data:datasets.All.values,backgroundColor:palette.a,borderRadius:6}]},options:{responsive:true,plugins:{legend:{display:false}},scales:{y:{beginAtZero:true,max:50,ticks:{callback:v=>v+'%'}},x:{grid:{display:false}}}}});
+document.querySelectorAll('[data-product]').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('[data-product]').forEach(b=>b.classList.remove('active'));btn.classList.add('active');const d=datasets[btn.dataset.product];pareto.data.labels=d.labels;pareto.data.datasets[0].data=d.values;pareto.update();}));
+new Chart(document.getElementById('instrumentChart'),{type:'bar',data:{labels:['EQ-07','EQ-12','EQ-03','EQ-09','EQ-15'],datasets:[{label:'Yield %',data:[93,91,88,74,69],backgroundColor:[palette.a,palette.a,palette.a,palette.c,palette.c],borderRadius:5}]},options:{indexAxis:'y',plugins:{legend:{display:false}},scales:{x:{min:50,max:100,ticks:{callback:v=>v+'%'}},y:{grid:{display:false}}}}});
+new Chart(document.getElementById('trendChart'),{type:'line',data:{labels:['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug'],datasets:[{label:'Process mean',data:[292,294,296,297,301,303,302,304],borderColor:palette.b,backgroundColor:palette.b,tension:.35},{label:'Review threshold',data:[310,310,310,310,310,310,310,310],borderColor:palette.c,borderDash:[6,6],pointRadius:0}]},options:{plugins:{legend:{labels:{boxWidth:10}}},scales:{x:{grid:{display:false}}}}});
+const s=document.getElementById('signalDemo');for(let i=0;i<85;i++){const el=document.createElement('i');const base=14+Math.random()*18;const peak=(i===28?125:i===61?155:i===62?90:0);el.style.height=Math.min(175,base+peak)+'px';s.appendChild(el);}
