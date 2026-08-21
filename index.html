@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Poojan Patel | Quality Automation Portfolio</title>
+  <meta name="description" content="Quality engineering, manufacturing analytics, RCA, and automation portfolio using synthetic demonstration data." />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header class="hero">
+    <nav class="nav wrap">
+      <div class="brand">PP // QUALITY AUTOMATION</div>
+      <div class="links"><a href="#projects">Projects</a><a href="#architecture">Architecture</a><a href="#methods">Methods</a></div>
+    </nav>
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">QUALITY ENGINEERING × DATA SYSTEMS</p>
+        <h1>Building the automation layer behind modern quality operations.</h1>
+        <p class="lede">Python pipelines, interactive QC analytics, root-cause investigation tooling, digital quality workflows, and environmental monitoring designed for regulated manufacturing environments.</p>
+        <div class="actions"><a class="btn primary" href="#projects">Explore prototypes</a><a class="btn" href="https://github.com/patelpoojan14-afk">GitHub profile</a></div>
+      </div>
+      <div class="terminal card"><div class="terminal-head"><span></span><span></span><span></span></div><pre>DATA SOURCES
+├─ run files
+├─ quality exports
+├─ REST APIs
+├─ equipment signals
+└─ environmental sensors
+
+PIPELINE
+harvest → validate → normalize
+→ stratify → analyze → visualize
+
+OUTPUT
+investigation-ready evidence</pre></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="wrap metrics">
+      <div class="metric card"><strong>100K+</strong><span>run-file scale demonstrated</span></div>
+      <div class="metric card"><strong>2-Level</strong><span>Pareto + quantitative RCA</span></div>
+      <div class="metric card"><strong>API + File</strong><span>multi-source data ingestion</span></div>
+      <div class="metric card"><strong>Traceable</strong><span>evidence-first automation logic</span></div>
+    </section>
+
+    <section id="projects" class="wrap section">
+      <p class="eyebrow">INTERACTIVE PROTOTYPES</p><h2>Selected automation systems</h2>
+      <div class="project-grid">
+        <article class="card project wide"><div><span class="tag">QC ANALYTICS</span><h3>Quality Intelligence Dashboard</h3><p>Interactive synthetic prototype combining FPY, final yield, Pareto failure modes, instrument performance, and quantitative RCA drill-down.</p><div class="filters"><button data-product="All" class="active">All</button><button data-product="Platform A">Platform A</button><button data-product="Platform B">Platform B</button></div></div><canvas id="paretoChart"></canvas></article>
+        <article class="card project"><span class="tag">INSTRUMENT HEALTH</span><h3>Failure Concentration Monitor</h3><p>Highlights equipment whose failures cluster around one repeated mode, helping separate process-wide signals from instrument-specific behavior.</p><canvas id="instrumentChart"></canvas></article>
+        <article class="card project"><span class="tag">STATISTICAL RCA</span><h3>Trend & Capability Review</h3><p>Distribution-focused investigation concept for migration-time, resolution, noise, and other quantitative characteristics.</p><canvas id="trendChart"></canvas></article>
+        <article class="card project"><span class="tag">SIGNAL ANALYTICS</span><h3>Peak / Noise Investigator</h3><p>Targeted feature extraction for abnormal peaks, signal position, current/temperature relationships, and retest comparisons.</p><div class="signal-demo" id="signalDemo"></div></article>
+        <article class="card project"><span class="tag">IOT MONITORING</span><h3>Environmental Data Pipeline</h3><p>API polling, scheduled collection, gap detection, catch-up, deduplication, and backup logic for temperature/humidity monitoring.</p><div class="status-list"><span><i class="ok"></i> Scheduled polling</span><span><i class="ok"></i> Gap repair</span><span><i class="ok"></i> Duplicate protection</span><span><i class="ok"></i> Historical export</span></div></article>
+        <article class="card project"><span class="tag">RECONCILIATION</span><h3>Lot Evidence Resolver</h3><p>Maps source evidence across datasets, preserves conflicts, and prevents silent inference when records cannot be deterministically reconciled.</p><div class="codebox">resolved: 21 / 21\nconflicts: 0\nunresolved: 0\nevidence trail: preserved</div></article>
+      </div>
+    </section>
+
+    <section id="architecture" class="wrap section">
+      <p class="eyebrow">SYSTEM DESIGN</p><h2>From fragmented data to investigation-ready evidence</h2>
+      <div class="architecture card">
+        <div class="node"><b>Sources</b><span>Run files</span><span>APIs</span><span>Trackers</span><span>Sensors</span></div><div class="arrow">→</div>
+        <div class="node"><b>Harvest</b><span>Python</span><span>Checkpointing</span><span>Parsing</span></div><div class="arrow">→</div>
+        <div class="node"><b>Validate</b><span>Schema checks</span><span>Reconciliation</span><span>Audit trail</span></div><div class="arrow">→</div>
+        <div class="node"><b>Analyze</b><span>Pareto</span><span>Statistics</span><span>Stratification</span></div><div class="arrow">→</div>
+        <div class="node"><b>Decide</b><span>RCA</span><span>CAPA input</span><span>Monitoring</span></div>
+      </div>
+    </section>
+
+    <section id="methods" class="wrap section methods">
+      <div><p class="eyebrow">ENGINEERING APPROACH</p><h2>Quality thinking + automation discipline</h2><p>I design tooling so the analysis is reproducible, inspectable, and useful to the people making decisions—not merely visually impressive.</p></div>
+      <div class="method-list card"><span>01 &nbsp; Define failure logic</span><span>02 &nbsp; Harvest source evidence</span><span>03 &nbsp; Validate & normalize</span><span>04 &nbsp; Stratify intelligently</span><span>05 &nbsp; Test hypotheses</span><span>06 &nbsp; Correct & monitor</span></div>
+    </section>
+
+    <section class="wrap disclaimer card"><strong>Confidentiality by design.</strong> All names, identifiers, values, failure labels, and datasets shown here are synthetic or generalized. This portfolio demonstrates engineering patterns and problem-solving methods rather than reproducing employer systems, controlled documents, or production data.</section>
+  </main>
+
+  <footer class="wrap footer">Poojan Patel · Greater Toronto Area · Quality Engineering & Automation</footer>
+  <script src="app.js"></script>
+</body>
+</html>
